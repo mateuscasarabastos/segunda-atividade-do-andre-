@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informativo: Colar de Ocultação</title>
+    <style>
+        /* Estilização Geral */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #e8f5e9; /* Verde Claro */
+            color: #2e7d32; /* Verde Escuro para o texto */
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            background-color: #c8e6c9;
+            width: 100%;
+            padding: 40px 0;
+            text-align: center;
+            border-bottom: 3px solid #81c784;
+        }
+
+        .container {
+            max-width: 800px;
+            background: white;
+            padding: 30px;
+            margin: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        h1, h2 {
+            color: #1b5e20;
+        }
+
+        .info-section {
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        /* Estilo do Formulário */
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            border-top: 2px solid #e8f5e9;
+            padding-top: 20px;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input, textarea {
+            padding: 12px;
+            border: 1px solid #a5d6a7;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #4caf50;
+            box-shadow: 0 0 5px rgba(76, 175, 80, 0.3);
+        }
+
+        button {
+            background-color: #4caf50;
+            color: white;
+            padding: 15px;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background-color: #388e3c;
+        }
+
+        footer {
+            margin-top: 20px;
+            font-size: 0.9em;
+            color: #666;
+            padding-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Colares de Identificação</h1>
+        <p>Promovendo empatia, suporte e visibilidade</p>
+    </header>
+
+    <div class="container">
+        <section class="info-section">
+            <h2>O que são as "Deficiências Ocultas"?</h2>
+            <p>Muitas condições, como o <strong>Autismo</strong>, TDAH ou deficiências auditivas, não são visíveis imediatamente. O uso do cordão ou colar ajuda a sinalizar para funcionários de estabelecimentos e para o público em geral que aquela pessoa possui necessidades específicas ou pode precisar de suporte e paciência.</p>
+            
+            <ul>
+                <li><strong>Cordão de Girassol:</strong> Símbolo internacional para deficiências ocultas.</li>
+                <li><strong>Cordão Colorido/Quebra-cabeça:</strong> Geralmente associado ao Transtorno do Espectro Autista (TEA).</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Fale Conosco</h2>
+            <p>Preencha os campos abaixo para dúvidas, elogios ou reclamações.</p>
+            
+            <form id="contactForm">
+                <label for="nome">Nome Completo:</label>
+                <input type="text" id="nome" name="nome" placeholder="Digite seu nome aqui" required>
+
+                <label for="cpf">CPF:</label>
+                <input type="text" id="cpf" name="cpf" placeholder="000.000.000-00" required>
+
+                <label for="mensagem">Dúvida, Elogio ou Reclamação:</label>
+                <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem aqui..." required></textarea>
+
+                <button type="submit">Enviar Informações</button>
+            </form>
+        </section>
+    </div>
+
+    <footer>
+        &copy; 2024 Informativo Sobre Acessibilidade
+    </footer>
+
+    <script>
+        // Pequena lógica para simular o envio do formulário
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Obrigado pelo contato! Suas informações foram enviadas com sucesso.');
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>
